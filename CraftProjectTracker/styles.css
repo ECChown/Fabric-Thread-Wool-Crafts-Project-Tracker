@@ -1,0 +1,125 @@
+﻿body {
+	font-size: 120%;
+	background-color: #383f64;
+	font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+}
+
+.box {
+	background-color: #110e1b;
+	padding: 3%;
+	border-radius: 12px;
+	margin: 0;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	font-size: 70%;
+}
+
+.loginInput {
+	width: 100%;
+	height: 40px;
+	border-width: 1px;
+	border-radius: 4px;
+}
+
+.loginForm {
+	color: #ffffff;
+	margin: 0;
+	text-align: left;
+}
+
+.bigButton {
+	color: #ffffff;
+	font-size: 90%;
+	line-height: 18px;
+	padding: 8px;
+	width: 100%;
+	border-width: 1px;
+	border-radius: 12px;
+	font-family: Georgia, serif;
+	font-weight: normal;
+	text-decoration: none;
+	font-style: normal;
+	font-variant: normal;
+	text-transform: none;
+	background-color: #383f64;
+	box-shadow: #1f2544 7px 7px 0px 1px;
+	display: inline-block;
+}
+
+.smallButton {
+	color: #ffffff;
+	font-size: 10px;
+	line-height: 20px;
+	border-width: 0px;
+	border-radius: 5px;
+	font-family: Georgia, serif;
+	font-weight: normal;
+	text-decoration: none;
+	font-style: normal;
+	font-variant: normal;
+	text-transform: none;
+	background-color: #7681b8;
+	display: inline-block;
+}
+
+.signUpInput {
+	width: 100%;
+	height: 30px;
+	border-width: 1px;
+	border-radius: 4px;
+}
+
+.warningText {
+	color: red;
+}
+
+#frontLeft {
+	margin: 0;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-210%, -69%);
+	text-align: right;
+	font-size: 70%;
+}
+
+#frontRight {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(118%, -69%);
+	text-align: left;
+	font-size: 70%;
+}
+
+#backLeft {
+	margin: 0;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-210%, 58%);
+	text-align: right;
+	font-size: 70%;
+}
+
+#backRight {
+	margin: 0;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(118%, 58%);
+	text-align: left;
+	font-size: 70%;
+}
+
+#centre {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-48%, -39%);
+	text-align: center;
+	font-size: 70%;
+}

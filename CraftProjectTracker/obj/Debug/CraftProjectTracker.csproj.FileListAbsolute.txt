@@ -1,0 +1,7 @@
+C:\Users\might\source\repos\CraftProjectTracker\bin\CraftProjectTracker.dll.config
+C:\Users\might\source\repos\CraftProjectTracker\bin\CraftProjectTracker.dll
+C:\Users\might\source\repos\CraftProjectTracker\bin\CraftProjectTracker.pdb
+C:\Users\might\source\repos\CraftProjectTracker\obj\Debug\CraftProjectTracker.csproj.AssemblyReference.cache
+C:\Users\might\source\repos\CraftProjectTracker\obj\Debug\CraftProjectTracker.csproj.CoreCompileInputs.cache
+C:\Users\might\source\repos\CraftProjectTracker\obj\Debug\CraftProjectTracker.dll
+C:\Users\might\source\repos\CraftProjectTracker\obj\Debug\CraftProjectTracker.pdb
