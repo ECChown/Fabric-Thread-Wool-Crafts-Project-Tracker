@@ -5,3 +5,10 @@ C:\Users\might\source\repos\CraftProjectTracker\obj\Debug\CraftProjectTracker.cs
 C:\Users\might\source\repos\CraftProjectTracker\obj\Debug\CraftProjectTracker.csproj.CoreCompileInputs.cache
 C:\Users\might\source\repos\CraftProjectTracker\obj\Debug\CraftProjectTracker.dll
 C:\Users\might\source\repos\CraftProjectTracker\obj\Debug\CraftProjectTracker.pdb
+C:\Users\might\OneDrive\Documents\GitHub\Fabric-Thread-Wool-Crafts-Project-Tracker\CraftProjectTracker\bin\CraftProjectTracker.dll.config
+C:\Users\might\OneDrive\Documents\GitHub\Fabric-Thread-Wool-Crafts-Project-Tracker\CraftProjectTracker\bin\CraftProjectTracker.dll
+C:\Users\might\OneDrive\Documents\GitHub\Fabric-Thread-Wool-Crafts-Project-Tracker\CraftProjectTracker\bin\CraftProjectTracker.pdb
+C:\Users\might\OneDrive\Documents\GitHub\Fabric-Thread-Wool-Crafts-Project-Tracker\CraftProjectTracker\obj\Debug\CraftProjectTracker.csproj.AssemblyReference.cache
+C:\Users\might\OneDrive\Documents\GitHub\Fabric-Thread-Wool-Crafts-Project-Tracker\CraftProjectTracker\obj\Debug\CraftProjectTracker.csproj.CoreCompileInputs.cache
+C:\Users\might\OneDrive\Documents\GitHub\Fabric-Thread-Wool-Crafts-Project-Tracker\CraftProjectTracker\obj\Debug\CraftProjectTracker.dll
+C:\Users\might\OneDrive\Documents\GitHub\Fabric-Thread-Wool-Crafts-Project-Tracker\CraftProjectTracker\obj\Debug\CraftProjectTracker.pdb
