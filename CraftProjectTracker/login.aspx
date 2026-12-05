@@ -4,19 +4,22 @@
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-    <title>Theatre: Login</title>
+    <title>Crafting Tracker: Login</title>
 		<link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-    <div class="box" style = "width: 34%; line-height: 30px;">
+<body runat="server">
+    <div runat="server" class="box" style = "width: 34%; line-height: 30px;">
 		<label style = "font-size:150%; color:#ffffff;" type="text">Login</label><br/><br/>
-		<form class="loginForm">
-			Username: <input name="username" type="text" placeholder="Username" id="unField" class="loginInput"/> <br/><br/>
-			Password: <input name="password" type="password" placeholder="Password" id="pwField" class="loginInput"/> <br/> <br/><br/>
+	
+		<form id="form1" runat="server" class="loginForm">
+			Username: <asp:TextBox name="username" ID="unField" placeholder="Username" class="loginInput" runat="server"></asp:TextBox>
+			Password: <input name="password" type="password" placeholder="Password" id="pwField" class="loginInput" runat="server"/> <br/> <br/>
+			<text class="warningText" id="errTxt"></text><br/>
+			<asp:Button ID="loginButton" runat="server" Text="LOG IN" class="bigButton" OnClick="loginButton_Click"/><br />
+			<asp:Button ID="signupButton" runat="server" Text="Sign up!" class="smallButton" OnServerClick="LoginVerification" />
 		</form>
-		<text class="warningText" id="errTxt"></text><br/>
-		<input type="submit" value="Log in" class="bigButton" onclick="loginVerification();"/><br/><br/>
-		<input type="button" value="Sign up!" class="smallButton" onclick="loadPage('signUp');"/>
+
+
 	</div>
 </body>
 </html>

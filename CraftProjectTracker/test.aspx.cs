@@ -53,6 +53,10 @@ namespace CraftProjectTracker
                 Debug.Write("Fail.\n");
             }
         }
+        
+        protected void readDatabase()
+        {
 
+        }
     }
 }
