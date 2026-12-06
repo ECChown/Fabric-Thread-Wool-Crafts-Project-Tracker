@@ -15,8 +15,8 @@
 			Username: <asp:TextBox name="username" ID="unField" placeholder="Username" class="loginInput" runat="server"></asp:TextBox>
 			Password: <input name="password" type="password" placeholder="Password" id="pwField" class="loginInput" runat="server"/> <br/> <br/>
 			<text class="warningText" id="errTxt"></text><br/>
-			<asp:Button ID="loginButton" runat="server" Text="LOG IN" class="bigButton" OnClick="loginButton_Click"/><br />
-			<asp:Button ID="signupButton" runat="server" Text="Sign up!" class="smallButton" OnServerClick="LoginVerification" />
+			<asp:Button ID="loginButton" runat="server" Text="LOG IN" class="bigButton" OnClick="loginButton_Click"/><br /><br />
+			<asp:Button ID="signupButton" runat="server" Text="Sign up!" class="smallButton" OnClick="signupButton_Click" style="display:block; margin-left:auto; margin-right:auto"/>
 		</form>
 
 
