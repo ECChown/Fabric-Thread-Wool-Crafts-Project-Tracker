@@ -11,7 +11,7 @@
     <div class="box" style = "width: 50%; line-height: 24px;">
 		<label style = "font-size:150%; color:#ffffff;"" type="text">Sign Up</label><br/>
 		<form class="loginForm" runat="server">
-			Username: <input name="username" type="text" placeholder="Username" class="signUpInput" id="unSUfield" runat="server"/> <br/>
+			Username: <input name="username" type="text" placeholder="Username" class="signUpInput" id="unSUfield" maxlength="16" runat="server"/> <br/>
 			Password: <input name="password" type="password" placeholder="Password" class="signUpInput" id="pwSUfield" runat="server"/> <br/>
             Re-enter password: <input name="passwordReEntry" type="password" placeholder="Password" class="signUpInput" id="pw2SUfield" runat="server"/> <br/>
             First Name: <input name="firstName" type="text" placeholder="John" class="signUpInput" id="fnSUfield" runat="server"/><br/>
@@ -19,7 +19,7 @@
             Email: <input name="email" type="text" placeholder="user@example.com"  class="signUpInput" id="emSUfield" runat="server"/><br/>
             DoB: <input name="dob" type="text"  class="signUpInput" id="dobSUfield" runat="server"/><br/><br/>
             
-			<text class="warningText"></text></br><br/>
+			<text class="warningText" id="warningTxt" runat="server"></text></br><br/>
 			<asp:Button ID="signUpSUbutton" runat="server" Text="SIGN UP" class="bigButton" OnClick="signUpSUbutton_Click1"/><br /><br />
 			<asp:Button ID="loginSUbutton" runat="server" Text="Log in" class="smallButton" OnClick="loginSUButton_Click" style="display:block; margin-left:auto; margin-right:auto"/>
 		</form>

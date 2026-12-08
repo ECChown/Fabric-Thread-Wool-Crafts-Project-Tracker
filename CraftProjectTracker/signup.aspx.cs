@@ -1,11 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data.SqlClient;
+using System.Diagnostics;
 using System.Linq;
 using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
-using System.Diagnostics;
-using System.Data.SqlClient;
+using System.Xml;
 
 
 namespace CraftProjectTracker
@@ -31,14 +32,49 @@ namespace CraftProjectTracker
             string readSurname = lnSUfield.Value;
             string readEmail = emSUfield.Value;
             string readDoB = dobSUfield.Value;
-            DataValidation(readUsername, readPassword, readRePassword, readName, readSurname, readEmail, readDoB);
-            SaveInfo(readUsername, readPassword, readName, readSurname, readEmail);
+            if (DataValidation(readUsername, readPassword, readRePassword, readEmail, readDoB))
+            {
+                SaveInfo(readUsername, readPassword, readName, readSurname, readEmail);
+            }
         }
 
-        protected bool DataValidation(string un,string pw,string pw2,string name,string surn,string email, string dob)
+        protected bool DataValidation(string usn, string pw,string pw2,string email, string dob)
         {
-            return false;
+            if (pw != pw2)
+            {
+                warningTxt.InnerText = "Passwords do not match.";
+                Debug.Write("Passwords do not match.");
+                return false;
+            }
+            if (email.Contains('@') == false)
+            {
+                warningTxt.InnerText = "Invalid email.";
+                Debug.Write("Invalid email.");
+                return false;
+            }
+            SqlDataReader myreader;
+            var sqlWork = new SqlCommand();
+            //find a row from Users table where Username matches
+            sqlWork.CommandText = "select [UserName] from [User] where [UserName] ='" + usn + "'";
+            sqlWork.CommandType = System.Data.CommandType.Text;
+            //Get Database information from DBClass.cs, for development we will be editing the Crafting.Dev database
+            DBClass.PrepareQuery(sqlWork, "DEV");
+            myreader = sqlWork.ExecuteReader();
+            //If a username is found
+            if (myreader.HasRows)
+            {
+                warningTxt.InnerText = "Username taken.";
+                DBClass.CloseQuery(myreader, sqlWork);
+                return false;
+            }
+            else
+            {
+                DBClass.CloseQuery(myreader, sqlWork);
+                return true;
+            }
         }
+
+  
 
         protected bool SaveInfo(string un, string pw, string name, string surn, string email)
         {

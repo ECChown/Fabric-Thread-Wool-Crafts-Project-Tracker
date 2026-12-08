@@ -30,7 +30,7 @@ namespace CraftProjectTracker
 
             var sqlWork = new SqlCommand();
             //find a row from Users table where Username and password match
-            sqlWork.CommandText = "select * from [User] where [UserName] ='" + usn + "' and [Password] = '" + pwf + "'";
+            sqlWork.CommandText = "select [UserName] from [User] where [UserName] ='" + usn + "' and [Password] = '" + pwf + "'";
             sqlWork.CommandType = System.Data.CommandType.Text;
             //Get Database information from DBClass.cs, for development we will be editing the Crafting.Dev database
             DBClass.PrepareQuery(sqlWork, "DEV");
