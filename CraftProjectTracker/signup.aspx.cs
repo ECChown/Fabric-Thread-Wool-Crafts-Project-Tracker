@@ -2,11 +2,16 @@
 using System.Collections.Generic;
 using System.Data.SqlClient;
 using System.Diagnostics;
+using System.IO;
 using System.Linq;
+using System.Security.Cryptography;
+using System.Security.Policy;
+using System.Text;
 using System.Web;
 using System.Web.UI;
 using System.Web.UI.WebControls;
 using System.Xml;
+using static System.Net.Mime.MediaTypeNames;
 
 
 namespace CraftProjectTracker
@@ -37,9 +42,10 @@ namespace CraftProjectTracker
                 SaveInfo(readUsername, readPassword, readName, readSurname, readEmail);
             }
         }
-
+        
         protected bool DataValidation(string usn, string pw,string pw2,string email, string dob)
         {
+
             if (pw != pw2)
             {
                 warningTxt.InnerText = "Passwords do not match.";
@@ -78,7 +84,14 @@ namespace CraftProjectTracker
 
         protected bool SaveInfo(string un, string pw, string name, string surn, string email)
         {
-            string insertQuery = "insert into [User] ([UserName],[Surname],[FirstName],[Password],[Email]) values ('" + un + "','" + surn + "','" + name + "','" + pw + "','" + email + "')";
+            //Hash password using Sha256
+            var hashAsString = "";
+            using (var sha256 = new SHA256Managed())
+            {
+                hashAsString = BitConverter.ToString(sha256.ComputeHash(Encoding.UTF8.GetBytes(pw))).Replace("-", "");
+            }
+            string insertQuery = "insert into [User] ([UserName],[Surname],[FirstName],[Password],[Email]) values ('" + un + "','" + surn + "','" + name + "','" + hashAsString + "','" + email + "')";
+            
             SqlDataReader myreader;
             try
             {
@@ -93,10 +106,10 @@ namespace CraftProjectTracker
             }
             catch
             {
-                Debug.Write("Fail.");
+                Debug.Write("Fail.\n");
                 return false;
             }
-            
+
         }
     }
 }

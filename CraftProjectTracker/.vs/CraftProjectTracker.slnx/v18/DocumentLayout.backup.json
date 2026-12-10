@@ -3,27 +3,43 @@
   "WorkspaceRootPath": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|c:\\users\\might\\onedrive\\documents\\github\\fabric-thread-wool-crafts-project-tracker\\craftprojecttracker\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\test.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:test.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|c:\\users\\might\\onedrive\\documents\\github\\fabric-thread-wool-crafts-project-tracker\\craftprojecttracker\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\dbclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:dbclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\test.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:test.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|CraftProjectTracker||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\test.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:test.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\test.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{397CF117-0AAE-4332-B63B-C9B4E8A89E63}|CraftProjectTracker.csproj|solutionrelative:test.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     }
   ],
   "DocumentGroupContainers": [
@@ -33,8 +49,64 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\login.aspx.cs",
+              "RelativeDocumentMoniker": "login.aspx.cs",
+              "ToolTip": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\login.aspx.cs",
+              "RelativeToolTip": "login.aspx.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowCsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T14:40:48.417Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "login.aspx",
+              "DocumentMoniker": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\login.aspx",
+              "RelativeDocumentMoniker": "login.aspx",
+              "ToolTip": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\login.aspx",
+              "RelativeToolTip": "login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-10T14:40:43.344Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwDAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-09T14:54:01.708Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T14:51:03.098Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
@@ -43,7 +115,7 @@
               "RelativeDocumentMoniker": "DBClass.cs",
               "ToolTip": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\DBClass.cs",
               "RelativeToolTip": "DBClass.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAADwvzMAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAC4AAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T15:09:56.555Z",
               "EditorCaption": "",
@@ -51,13 +123,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "signup.aspx.cs",
               "DocumentMoniker": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\signup.aspx.cs",
               "RelativeDocumentMoniker": "signup.aspx.cs",
               "ToolTip": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\signup.aspx.cs",
               "RelativeToolTip": "signup.aspx.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAwwEUAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAD4AAAAAAAAAAAArwFgAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T13:26:37.405Z",
               "EditorCaption": "",
@@ -74,11 +146,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
               "WhenOpened": "2026-12-05T14:22:31.788Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "CraftProjectTracker",
               "DocumentMoniker": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\CraftProjectTracker.csproj",
               "RelativeDocumentMoniker": "CraftProjectTracker.csproj",
@@ -90,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 8,
               "Title": "test.aspx.cs",
               "DocumentMoniker": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\test.aspx.cs",
               "RelativeDocumentMoniker": "test.aspx.cs",
@@ -99,12 +172,11 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T20:28:23.016Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "test.aspx",
               "DocumentMoniker": "C:\\Users\\might\\OneDrive\\Documents\\GitHub\\Fabric-Thread-Wool-Crafts-Project-Tracker\\CraftProjectTracker\\test.aspx",
               "RelativeDocumentMoniker": "test.aspx",
@@ -113,7 +185,6 @@
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2026-12-06T13:25:31.025Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
